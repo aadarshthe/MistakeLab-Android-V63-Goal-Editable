@@ -1,0 +1,61 @@
+{
+  "pdfjs": "4.10.38",
+  "method": "5 measured samples after one warm-up, synthetic text PDFs, actual bundled PDF.js, production text parser, no rendering/OCR",
+  "cases": [
+    {
+      "questions": 25,
+      "layout": "single-column",
+      "exact_questions": 25,
+      "exact_keys": 25,
+      "median_ms": 63.19,
+      "p95_ms": 131.88,
+      "worst_ms": 131.88
+    },
+    {
+      "questions": 25,
+      "layout": "two-column",
+      "exact_questions": 25,
+      "exact_keys": 25,
+      "median_ms": 23.19,
+      "p95_ms": 27.57,
+      "worst_ms": 27.57
+    },
+    {
+      "questions": 50,
+      "layout": "single-column",
+      "exact_questions": 50,
+      "exact_keys": 50,
+      "median_ms": 12.37,
+      "p95_ms": 20.26,
+      "worst_ms": 20.26
+    },
+    {
+      "questions": 50,
+      "layout": "two-column",
+      "exact_questions": 50,
+      "exact_keys": 50,
+      "median_ms": 12.41,
+      "p95_ms": 22.33,
+      "worst_ms": 22.33
+    },
+    {
+      "questions": 100,
+      "layout": "single-column",
+      "exact_questions": 100,
+      "exact_keys": 100,
+      "median_ms": 27.64,
+      "p95_ms": 32.4,
+      "worst_ms": 32.4
+    },
+    {
+      "questions": 100,
+      "layout": "two-column",
+      "exact_questions": 100,
+      "exact_keys": 100,
+      "median_ms": 18.78,
+      "p95_ms": 24.13,
+      "worst_ms": 24.13
+    }
+  ],
+  "missing_key": "24/25 detected; no invented key"
+}

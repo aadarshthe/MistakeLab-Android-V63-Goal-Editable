@@ -1,0 +1,70 @@
+[
+  {
+    "file": "Polity - Weekly Test - 1 -  Questions (2).pdf",
+    "expected_count": 50,
+    "pages": 20,
+    "below_ocr_text_threshold": 0,
+    "questionCandidates": [
+      42,
+      41,
+      49
+    ],
+    "keyCandidates": [
+      0,
+      0,
+      0
+    ],
+    "one_run_ms": 1469.94
+  },
+  {
+    "file": "Polity - Weekly Test - 1 -  Solutions (1).pdf",
+    "expected_count": 50,
+    "pages": 83,
+    "below_ocr_text_threshold": 0,
+    "questionCandidates": [
+      50,
+      50,
+      50
+    ],
+    "keyCandidates": [
+      50,
+      50,
+      50
+    ],
+    "one_run_ms": 2466.35
+  },
+  {
+    "file": "Polity - Weekly Test - 3 - Questions (2).pdf",
+    "expected_count": 100,
+    "pages": 39,
+    "below_ocr_text_threshold": 0,
+    "questionCandidates": [
+      83,
+      83,
+      99
+    ],
+    "keyCandidates": [
+      0,
+      0,
+      0
+    ],
+    "one_run_ms": 1716.1
+  },
+  {
+    "file": "Polity - Weekly Test - 3 - Solutions (1).pdf",
+    "expected_count": 100,
+    "pages": 171,
+    "below_ocr_text_threshold": 171,
+    "questionCandidates": [
+      0,
+      0,
+      0
+    ],
+    "keyCandidates": [
+      0,
+      0,
+      0
+    ],
+    "one_run_ms": 406.12
+  }
+]

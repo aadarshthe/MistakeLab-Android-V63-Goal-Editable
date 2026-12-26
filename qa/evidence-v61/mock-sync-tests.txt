@@ -1,0 +1,12 @@
+✔ stale compare-and-swap write is rejected; dirty local records retained (3.775072ms)
+✔ network error retains dirty state; later manual retry uses same revision and persists (19.408795ms)
+✔ newer clean cloud state deferred while active quiz; applied after completion (2.492769ms)
+✔ clean cloud sync loads saved tests even with PDF storage unavailable; lazy refs survive subsequent writes (1.547634ms)
+ℹ tests 4
+ℹ suites 0
+ℹ pass 4
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 174.824602

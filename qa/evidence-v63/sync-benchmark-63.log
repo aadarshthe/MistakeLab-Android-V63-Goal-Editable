@@ -1,0 +1,5 @@
+{"tests":10,"questions":1000,"bytes":288444,"medianMs":3.53,"p95Ms":5.51,"worstMs":5.51}
+{"tests":50,"questions":5000,"bytes":1441764,"medianMs":32.99,"p95Ms":64.65,"worstMs":64.65}
+{"tests":100,"questions":10000,"bytes":2883414,"medianMs":94.28,"p95Ms":164.81,"worstMs":164.81}
+{"tests":250,"questions":25000,"bytes":7208664,"medianMs":130.46,"p95Ms":271.46,"worstMs":271.46}
+{"tests":500,"questions":50000,"bytes":14417414,"medianMs":356.78,"p95Ms":892.73,"worstMs":892.73}

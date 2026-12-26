@@ -1,0 +1,44 @@
+plugins {
+    alias(libs.plugins.android.application)
+    alias(libs.plugins.kotlin.android)
+    alias(libs.plugins.kotlin.compose)
+}
+
+android {
+    namespace 'com.mistakelab.upsc'
+    compileSdk 35
+    buildToolsVersion "35.0.0"
+    defaultConfig {
+        applicationId 'com.mistakelab.upsc.mobile'
+        minSdk 24
+        targetSdk 35
+        versionCode 65
+        versionName '63.0-sync-repair'
+        manifestPlaceholders = [appLabel: 'MistakeLab']
+    }
+    buildTypes {
+        debug {
+            applicationIdSuffix (project.hasProperty('sideBySide') ? '.v602dev' : '.v60dev')
+            manifestPlaceholders = [appLabel: project.hasProperty('sideBySide') ? 'MistakeLab V63' : 'MistakeLab Native V60']
+        }
+        release { minifyEnabled false }
+    }
+    buildFeatures { compose true }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+    kotlinOptions { jvmTarget = '17' }
+}
+
+dependencies {
+    implementation(platform(libs.compose.bom))
+    implementation(libs.activity.compose)
+    implementation(libs.lifecycle.runtime.ktx)
+    implementation(libs.lifecycle.viewmodel.ktx)
+    implementation(libs.compose.ui)
+    implementation(libs.compose.foundation)
+    implementation(libs.compose.material3)
+    implementation(libs.compose.icons)
+    testImplementation(libs.junit)
+}

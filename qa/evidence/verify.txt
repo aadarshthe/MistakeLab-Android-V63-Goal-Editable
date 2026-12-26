@@ -1,0 +1,3 @@
+PASS: All 45 JavaScript files parsed by Node
+PASS: 70 HTML paths, 6 CSS asset references, media and font assets, build identifier
+PASS: Script, stylesheet and vendor checksums

@@ -1,0 +1,13 @@
+✔ stale compare-and-swap write is rejected; dirty local records retained (7.712664ms)
+✔ network error retains dirty state; later manual retry uses same revision and persists (24.214321ms)
+✔ newer clean cloud state deferred while active quiz; applied after completion (2.401545ms)
+✔ clean cloud sync loads saved tests even with PDF storage unavailable; lazy refs survive subsequent writes (3.878545ms)
+✔ two-goal cloud pull keeps device selection and writes canonical UPSC with both saved test libraries (5.27164ms)
+ℹ tests 5
+ℹ suites 0
+ℹ pass 5
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 355.279938
